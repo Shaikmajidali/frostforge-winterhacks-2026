@@ -4,7 +4,7 @@
  */
 "use strict";
 
-const VERSION = "gph-v9";
+const VERSION = "gph-v10";
 const SHELL = [
   "./", "index.html", "signin.html", "signup.html", "groups.html", "joined.html", "nomatch.html",
   "santa.html", "offline.html", "style.css", "common.js", "auth.js", "index.js", "groups.js", "joined.js",

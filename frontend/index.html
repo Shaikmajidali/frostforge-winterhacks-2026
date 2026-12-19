@@ -14,7 +14,7 @@
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="format-detection" content="telephone=no">
 <title>Gate Pass Home</title>
-<link rel="stylesheet" href="style.css?v=9">
+<link rel="stylesheet" href="style.css?v=10">
 </head>
 <body data-needs-auth>
 <a class="skip" href="#main">Skip to content</a>
@@ -40,26 +40,11 @@
 
       <div class="row">
         <label for="name">First name
-          <input id="name" name="name" maxlength="20" autocomplete="given-name" placeholder="Enter your first name" required>
+          <input id="name" name="name" maxlength="20" autocomplete="given-name" placeholder="Your name" required>
         </label>
-        <div class="field">
-          <span class="plabel" id="pick-label">Pickup point</span>
-          <button type="button" class="light" id="locate" aria-describedby="locnote">📍 Add my current location</button>
-        </div>
-      </div>
-
-      <div class="pickinfo" aria-labelledby="pick-label">
-        <div class="pbox">
-          <span class="pin" aria-hidden="true">📍</span>
-          <div>
-            <b id="pickname">Hostel main gate</b>
-            <small id="locnote" aria-live="polite">Your group meets at the hostel main gate.</small>
-          </div>
-        </div>
-        <div class="mapbox mini" id="pickmap">
-          <iframe id="pickframe" title="Your pickup location" loading="lazy"></iframe>
-        </div>
-        <button type="button" class="plain" id="clearloc" hidden>Use the hostel main gate instead</button>
+        <label for="time">Leaving time
+          <input id="time" name="time" type="time" required>
+        </label>
       </div>
 
       <div class="row">
@@ -80,17 +65,27 @@
             <option>Vidyanagar</option>
           </select>
         </label>
-        <label for="date">Date (today to 25 days ahead)
+        <label for="date">Date
           <select id="date" name="date" required>
             <option value="">Choose a date</option>
           </select>
         </label>
       </div>
 
-      <div class="row">
-        <label for="time">Leaving time
-          <input id="time" name="time" type="time" required>
-        </label>
+      <div class="pickinfo" aria-labelledby="pick-label">
+        <span class="plabel" id="pick-label">Pickup point</span>
+        <div class="pbox">
+          <span class="pin" aria-hidden="true">📍</span>
+          <div class="ptext">
+            <b id="pickname">Hostel main gate</b>
+            <small id="locnote" aria-live="polite">Your group meets at the hostel main gate.</small>
+          </div>
+          <button type="button" class="light" id="locate" aria-describedby="locnote">📍 Use my location</button>
+        </div>
+        <div class="mapbox mini" id="pickmap">
+          <iframe id="pickframe" title="Your pickup location" loading="lazy"></iframe>
+        </div>
+        <button type="button" class="plain" id="clearloc" hidden>Use the hostel main gate instead</button>
       </div>
 
       <button type="submit">Find groups for my ride</button>
@@ -104,7 +99,7 @@
 
 <noscript><p class="noscript">Please turn on JavaScript to find a ride.</p></noscript>
 
-<script src="common.js?v=9"></script>
-<script src="index.js?v=9"></script>
+<script src="common.js?v=10"></script>
+<script src="index.js?v=10"></script>
 </body>
 </html>

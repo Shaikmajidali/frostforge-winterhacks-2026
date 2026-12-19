@@ -35,8 +35,9 @@
     for (let i = 0; i <= DAYS_AHEAD; i++) {
       const d = new Date();
       d.setDate(d.getDate() + i);
-      const label = d.toLocaleDateString("en-IN", {weekday: "short", day: "numeric", month: "short", year: "numeric"});
-      const option = el("option", (i ? "" : "Today, ") + label);
+      const weekday = d.toLocaleDateString("en-IN", {weekday: "short"});
+      const dayMonth = d.toLocaleDateString("en-IN", {day: "numeric", month: "short"});
+      const option = el("option", `${i ? weekday : "Today"}, ${dayMonth}`);
       option.value = toISODate(d);
       fragment.append(option);
     }
@@ -72,7 +73,7 @@
     $("pickname").textContent = "My current location";
     $("pickmap").classList.add("on");
     $("clearloc").hidden = false;
-    $("locate").textContent = `${PIN} Update my location`;
+    $("locate").textContent = `${PIN} Update location`;
   }
 
   // Go back to the hostel main gate and tell the person why.
@@ -83,7 +84,7 @@
     $("locnote").textContent = note;
     $("pickmap").classList.remove("on");
     $("clearloc").hidden = true;
-    $("locate").textContent = `${PIN} Add my current location`;
+    $("locate").textContent = `${PIN} Use my location`;
   }
 
   function onPosition({coords}) {
