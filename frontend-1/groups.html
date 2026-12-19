@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#070d26">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Gate Pass">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="format-detection" content="telephone=no">
+<title>Matching groups · Gate Pass Home</title>
+<link rel="stylesheet" href="style.css?v=9">
+</head>
+<body data-needs-auth data-needs-trip>
+<a class="skip" href="#main">Skip to content</a>
+<div class="aurora" aria-hidden="true"><i></i><i></i><i></i></div>
+
+<header>
+  <div class="bar">
+    <a class="brand" href="index.html">
+      <span class="logo" aria-hidden="true">❄</span>
+      <span class="name"><b>Gate Pass Home</b><small>Share an auto to the station</small></span>
+    </a>
+    <span class="season">Winter break rides</span>
+  </div>
+</header>
+
+<main id="main">
+  <p id="msg" role="status" aria-live="polite"></p>
+
+  <section id="matches" class="on" aria-labelledby="matches-title">
+    <h2 id="matches-title">Matching groups</h2>
+    <div id="list" aria-live="polite"></div>
+    <button class="light" data-new>Create new group</button>
+    <button class="light" data-back>Change my trip</button>
+  </section>
+</main>
+
+<noscript><p class="noscript">Please turn on JavaScript to see matching groups.</p></noscript>
+
+<script src="common.js?v=9"></script>
+<script src="groups.js?v=9"></script>
+</body>
+</html>

@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Share an auto with other students from your hostel to the railway station during winter break.">
+<meta name="theme-color" content="#070d26">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Gate Pass">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="format-detection" content="telephone=no">
+<title>Gate Pass Home</title>
+<link rel="stylesheet" href="style.css?v=9">
+</head>
+<body data-needs-auth>
+<a class="skip" href="#main">Skip to content</a>
+<div class="aurora" aria-hidden="true"><i></i><i></i><i></i></div>
+
+<header>
+  <div class="bar">
+    <a class="brand" href="index.html">
+      <span class="logo" aria-hidden="true">❄</span>
+      <span class="name"><b>Gate Pass Home</b><small>Share an auto to the station</small></span>
+    </a>
+    <span class="season">Winter break rides</span>
+  </div>
+</header>
+
+<main id="main">
+  <p id="msg" role="status" aria-live="polite"></p>
+
+  <section id="add" class="on" aria-labelledby="trip-title">
+    <form class="card formcard" id="trip" novalidate>
+      <h2 id="trip-title">Find your ride home</h2>
+      <p class="sub" id="greet">Tell us when you are leaving and we will match you with other students.</p>
+
+      <div class="row">
+        <label for="name">First name
+          <input id="name" name="name" maxlength="20" autocomplete="given-name" placeholder="Enter your first name" required>
+        </label>
+        <div class="field">
+          <span class="plabel" id="pick-label">Pickup point</span>
+          <button type="button" class="light" id="locate" aria-describedby="locnote">📍 Add my current location</button>
+        </div>
+      </div>
+
+      <div class="pickinfo" aria-labelledby="pick-label">
+        <div class="pbox">
+          <span class="pin" aria-hidden="true">📍</span>
+          <div>
+            <b id="pickname">Hostel main gate</b>
+            <small id="locnote" aria-live="polite">Your group meets at the hostel main gate.</small>
+          </div>
+        </div>
+        <div class="mapbox mini" id="pickmap">
+          <iframe id="pickframe" title="Your pickup location" loading="lazy"></iframe>
+        </div>
+        <button type="button" class="plain" id="clearloc" hidden>Use the hostel main gate instead</button>
+      </div>
+
+      <div class="row">
+        <label for="station">Station
+          <select id="station" name="station" required>
+            <option value="">Choose a station</option>
+            <option>Secunderabad</option>
+            <option>Kacheguda</option>
+            <option>Nampally</option>
+            <option>Begumpet</option>
+            <option>Lingampalli</option>
+            <option>Hitec City</option>
+            <option>Malkajgiri</option>
+            <option>Sanathnagar</option>
+            <option>Moula Ali</option>
+            <option>Cherlapalli</option>
+            <option>Falaknuma</option>
+            <option>Vidyanagar</option>
+          </select>
+        </label>
+        <label for="date">Date (today to 25 days ahead)
+          <select id="date" name="date" required>
+            <option value="">Choose a date</option>
+          </select>
+        </label>
+      </div>
+
+      <div class="row">
+        <label for="time">Leaving time
+          <input id="time" name="time" type="time" required>
+        </label>
+      </div>
+
+      <button type="submit">Find groups for my ride</button>
+    </form>
+
+    <div class="scene">
+      <iframe src="santa.html" title="Santa wishes you a Merry Christmas" loading="lazy"></iframe>
+    </div>
+  </section>
+</main>
+
+<noscript><p class="noscript">Please turn on JavaScript to find a ride.</p></noscript>
+
+<script src="common.js?v=9"></script>
+<script src="index.js?v=9"></script>
+</body>
+</html>

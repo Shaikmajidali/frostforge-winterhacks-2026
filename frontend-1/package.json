@@ -1,0 +1,11 @@
+{
+  "name": "gate-pass-home",
+  "version": "3.0.0",
+  "private": true,
+  "description": "Share an auto from the hostel to the railway station during winter break.",
+  "scripts": {
+    "start": "python3 -m http.server 5173",
+    "check": "node --check common.js && node --check auth.js && node --check index.js && node --check groups.js && node --check joined.js && node --check sw.js",
+    "build": "mkdir -p dist && cp -r *.html *.css *.js manifest.webmanifest icons dist/"
+  }
+}

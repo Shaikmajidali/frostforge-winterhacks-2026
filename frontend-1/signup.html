@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Create a Gate Pass Home account to share an auto to the railway station.">
+<meta name="theme-color" content="#070d26">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Gate Pass">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="format-detection" content="telephone=no">
+<title>Sign up · Gate Pass Home</title>
+<link rel="stylesheet" href="style.css?v=9">
+</head>
+<body data-guest-only>
+<a class="skip" href="#main">Skip to content</a>
+<div class="aurora" aria-hidden="true"><i></i><i></i><i></i></div>
+
+<header>
+  <div class="bar">
+    <a class="brand" href="signin.html">
+      <span class="logo" aria-hidden="true">❄</span>
+      <span class="name"><b>Gate Pass Home</b><small>Share an auto to the station</small></span>
+    </a>
+    <nav class="authnav" aria-label="Account">
+      <a href="signin.html">Sign in</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div class="authwrap">
+    <aside class="hero">
+      <h1>Your winter break ride, <em>sorted in a minute</em></h1>
+      <p class="lead">Create an account once, then book a shared auto to the station in a few taps.</p>
+      <ul class="perks">
+        <li><span aria-hidden="true">👥</span>Meet students leaving at your time</li>
+        <li><span aria-hidden="true">🗺️</span>One route for the whole group on Google Maps</li>
+        <li><span aria-hidden="true">💬</span>Send the trip to the auto driver on WhatsApp</li>
+      </ul>
+      <div class="stage3d" aria-hidden="true">
+        <div class="stack">
+          <div class="tile t1"><b>Hostel main gate</b><small>Pickup point</small></div>
+          <div class="tile t2"><b>Shared auto</b><small>3 students · 1 fare</small></div>
+          <div class="tile t3"><b>Nampally station 🚉</b><small>Home for the holidays</small></div>
+        </div>
+      </div>
+    </aside>
+
+    <section class="on" aria-labelledby="signup-title">
+      <p id="msg" role="status" aria-live="polite"></p>
+      <form class="card authcard" id="signup" data-auth="signup" novalidate>
+        <div class="tabs">
+          <a href="signin.html">Sign in</a>
+          <a href="signup.html" aria-current="page">Sign up</a>
+        </div>
+        <h1 id="signup-title">Create your account</h1>
+        <p class="sub">It takes less than a minute.</p>
+
+        <div class="fgroup">
+          <label for="name">First name</label>
+          <input id="name" name="name" maxlength="20" autocomplete="given-name" placeholder="Enter your first name" required aria-describedby="name-err">
+          <small class="fielderr" id="name-err" aria-live="polite"></small>
+        </div>
+
+        <div class="fgroup">
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" inputmode="email" autocomplete="email" placeholder="Enter your email address" required aria-describedby="email-err">
+          <small class="fielderr" id="email-err" aria-live="polite"></small>
+        </div>
+
+        <div class="fgroup">
+          <label for="password">Password</label>
+          <div class="pw">
+            <input id="password" name="password" type="password" autocomplete="new-password" placeholder="Create a password" required aria-describedby="password-err strength">
+            <button type="button" class="eye" data-for="password" aria-label="Show password" aria-pressed="false">Show</button>
+          </div>
+          <div class="meter" id="meter" data-level="0" aria-hidden="true"><i></i></div>
+          <small class="strength" id="strength" aria-live="polite"></small>
+          <small class="fielderr" id="password-err" aria-live="polite"></small>
+        </div>
+
+        <div class="fgroup">
+          <label for="confirm">Confirm password</label>
+          <div class="pw">
+            <input id="confirm" name="confirm" type="password" autocomplete="new-password" placeholder="Re-enter your password" required aria-describedby="confirm-err">
+            <button type="button" class="eye" data-for="confirm" aria-label="Show confirm password" aria-pressed="false">Show</button>
+          </div>
+          <small class="fielderr" id="confirm-err" aria-live="polite"></small>
+        </div>
+
+        <label class="check" for="remember"><input id="remember" name="remember" type="checkbox" checked> Keep me signed in on this device</label>
+
+        <button type="submit">Create account</button>
+        <p class="switch">Already have an account? <a href="signin.html">Sign in</a></p>
+        <p class="fine">Accounts are saved in this browser only.</p>
+      </form>
+    </section>
+  </div>
+</main>
+
+<noscript><p class="noscript">Please turn on JavaScript to create an account.</p></noscript>
+
+<script src="common.js?v=9"></script>
+<script src="auth.js?v=9"></script>
+</body>
+</html>

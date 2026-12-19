@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Sign in to Gate Pass Home to share an auto to the railway station.">
+<meta name="theme-color" content="#070d26">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Gate Pass">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="format-detection" content="telephone=no">
+<title>Sign in · Gate Pass Home</title>
+<link rel="stylesheet" href="style.css?v=9">
+</head>
+<body data-guest-only>
+<a class="skip" href="#main">Skip to content</a>
+<div class="aurora" aria-hidden="true"><i></i><i></i><i></i></div>
+
+<header>
+  <div class="bar">
+    <a class="brand" href="signin.html">
+      <span class="logo" aria-hidden="true">❄</span>
+      <span class="name"><b>Gate Pass Home</b><small>Share an auto to the station</small></span>
+    </a>
+    <nav class="authnav" aria-label="Account">
+      <a href="signup.html">Create account</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div class="authwrap">
+    <aside class="hero">
+      <h1>Go home together, <em>split the fare</em></h1>
+      <p class="lead">Match with students from your hostel who are leaving for the railway station at the same time and share one auto.</p>
+      <ul class="perks">
+        <li><span aria-hidden="true">🛺</span>Three seats per auto, so the fare is split three ways</li>
+        <li><span aria-hidden="true">📍</span>Your exact location stays on your device</li>
+        <li><span aria-hidden="true">⏱</span>Live countdown once your group is full</li>
+      </ul>
+      <div class="stage3d" aria-hidden="true">
+        <div class="stack">
+          <div class="tile t1"><b>Secunderabad</b><small>Sat 19 Dec · 6:30 pm</small></div>
+          <div class="tile t2"><b>2 students joined</b><small>2 of 3 seats filled</small></div>
+          <div class="tile t3"><b>Group full ✓</b><small>Leaves in 02:14:09</small></div>
+        </div>
+      </div>
+    </aside>
+
+    <section class="on" aria-labelledby="signin-title">
+      <p id="msg" role="status" aria-live="polite"></p>
+      <form class="card authcard" id="signin" data-auth="signin" novalidate>
+        <div class="tabs">
+          <a href="signin.html" aria-current="page">Sign in</a>
+          <a href="signup.html">Sign up</a>
+        </div>
+        <h1 id="signin-title">Welcome back</h1>
+        <p class="sub">Sign in to find your ride home.</p>
+
+        <div class="fgroup">
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" inputmode="email" autocomplete="email" placeholder="Enter your email address" required aria-describedby="email-err">
+          <small class="fielderr" id="email-err" aria-live="polite"></small>
+        </div>
+
+        <div class="fgroup">
+          <label for="password">Password</label>
+          <div class="pw">
+            <input id="password" name="password" type="password" autocomplete="current-password" placeholder="Enter your password" required aria-describedby="password-err">
+            <button type="button" class="eye" data-for="password" aria-label="Show password" aria-pressed="false">Show</button>
+          </div>
+          <small class="fielderr" id="password-err" aria-live="polite"></small>
+        </div>
+
+        <label class="check" for="remember"><input id="remember" name="remember" type="checkbox" checked> Keep me signed in on this device</label>
+
+        <button type="submit">Sign in</button>
+        <p class="switch">New here? <a href="signup.html">Create an account</a></p>
+        <p class="fine">Accounts are saved in this browser only.</p>
+      </form>
+    </section>
+  </div>
+</main>
+
+<noscript><p class="noscript">Please turn on JavaScript to sign in.</p></noscript>
+
+<script src="common.js?v=9"></script>
+<script src="auth.js?v=9"></script>
+</body>
+</html>

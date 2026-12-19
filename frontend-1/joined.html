@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#070d26">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Gate Pass">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="format-detection" content="telephone=no">
+<title>You joined · Gate Pass Home</title>
+<link rel="stylesheet" href="style.css?v=9">
+</head>
+<body data-needs-auth data-needs-trip>
+<a class="skip" href="#main">Skip to content</a>
+<div class="aurora" aria-hidden="true"><i></i><i></i><i></i></div>
+
+<header>
+  <div class="bar">
+    <a class="brand" href="index.html">
+      <span class="logo" aria-hidden="true">❄</span>
+      <span class="name"><b>Gate Pass Home</b><small>Share an auto to the station</small></span>
+    </a>
+    <span class="season">Winter break rides</span>
+  </div>
+</header>
+
+<main id="main">
+  <p id="msg" role="status" aria-live="polite"></p>
+
+  <section id="result" class="on" aria-labelledby="title">
+    <div class="card">
+      <h2 id="title"></h2>
+      <p id="info"></p>
+      <p id="people" aria-live="polite"></p>
+
+      <div class="ride" id="ridecard">
+        <div class="mapbox">
+          <svg class="map" viewBox="0 0 320 150" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+            <rect width="320" height="150" fill="#e8f3ee"/>
+            <g stroke="#fff" stroke-width="7" fill="none" stroke-linecap="round">
+              <path d="M0 40H320"/><path d="M70 0V150"/><path d="M230 0V150"/><path d="M0 92L320 22"/>
+            </g>
+            <path class="route" d="M70 122V78L150 62H230V32" fill="none" stroke="#2a6fdb" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          <iframe id="mapframe" title="Map of the station" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+
+        <div class="rideinfo">
+          <span class="badge">Group full · 3 of 3 seats</span>
+          <h3 id="dest"></h3>
+          <p id="where"></p>
+          <div class="avatars" id="avatars"></div>
+          <ul class="stops" id="stops"></ul>
+
+          <p class="label">Leaves in</p>
+          <div class="clock" id="clock" role="timer" aria-label="Time until the ride leaves">
+            <div><b>00</b><span>days</span></div>
+            <div><b>00</b><span>hours</span></div>
+            <div><b>00</b><span>min</span></div>
+            <div><b>00</b><span>sec</span></div>
+          </div>
+          <p id="left"></p>
+
+          <button type="button" id="share">Send trip to the auto driver</button>
+          <a class="maplink" id="maplink" target="_blank" rel="noopener">Open route in Google Maps</a>
+        </div>
+      </div>
+
+      <button class="light" data-back>Back to start</button>
+    </div>
+  </section>
+</main>
+
+<noscript><p class="noscript">Please turn on JavaScript to see your group.</p></noscript>
+
+<script src="common.js?v=9"></script>
+<script src="joined.js?v=9"></script>
+</body>
+</html>

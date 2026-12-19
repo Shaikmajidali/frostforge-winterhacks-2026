@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#070d26">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Gate Pass">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="format-detection" content="telephone=no">
+<title>No match · Gate Pass Home</title>
+<link rel="stylesheet" href="style.css?v=9">
+</head>
+<body data-needs-auth data-needs-trip>
+<a class="skip" href="#main">Skip to content</a>
+<div class="aurora" aria-hidden="true"><i></i><i></i><i></i></div>
+
+<header>
+  <div class="bar">
+    <a class="brand" href="index.html">
+      <span class="logo" aria-hidden="true">❄</span>
+      <span class="name"><b>Gate Pass Home</b><small>Share an auto to the station</small></span>
+    </a>
+    <span class="season">Winter break rides</span>
+  </div>
+</header>
+
+<main id="main">
+  <p id="msg" role="status" aria-live="polite"></p>
+
+  <section id="none" class="on" aria-labelledby="none-title">
+    <div class="card center">
+      <div class="road" aria-hidden="true">
+        <svg viewBox="0 0 200 140">
+          <path d="M22 62V34Q24 14 52 11L122 10Q146 12 154 30L158 40L146 42L136 27H62V66H22Z" fill="#1d1d1d"/>
+          <path d="M146 40L158 40L174 78H160Z" fill="#cfeef5" stroke="#1d1d1d" stroke-width="3" stroke-linejoin="round"/>
+          <path d="M100 26V92" stroke="#1d1d1d" stroke-width="4"/>
+          <path d="M64 46h9v30h24v9H64z" fill="#7a3b2e"/>
+          <circle cx="128" cy="45" r="9" fill="#a56b45"/>
+          <path d="M118 84V65q0-10 10-10t10 9l14 10-4 6-14-7v11z" fill="#8a7a52"/>
+          <path d="M148 68l12 12" stroke="#1d1d1d" stroke-width="4" stroke-linecap="round"/>
+          <path d="M16 112V66q0-6 8-6h40v26h82l12-10h16q14 6 16 26l-2 10h-14a18 18 0 0 0-36 0H70a22 22 0 0 0-44 0Z" fill="#f7c600" stroke="#1d1d1d" stroke-width="3" stroke-linejoin="round"/>
+          <path d="M20 92h42M76 100h58" stroke="#1d7a46" stroke-width="7"/>
+          <path d="M24 72h22M24 78h22M24 84h22" stroke="#1d1d1d" stroke-width="2"/>
+          <circle cx="185" cy="90" r="5" fill="#fff" stroke="#1d1d1d" stroke-width="2"/>
+          <rect x="14" y="96" width="6" height="10" fill="#c62828"/>
+          <g fill="#1d1d1d"><circle cx="48" cy="116" r="18"/><circle cx="170" cy="118" r="16"/></g>
+          <g fill="#c9ced1"><circle cx="48" cy="116" r="8"/><circle cx="170" cy="118" r="7"/></g>
+        </svg>
+      </div>
+      <h2 id="none-title">No match</h2>
+      <p>Nobody is leaving near your time yet.</p>
+      <button data-new>Create new group</button>
+      <button class="light" data-back>Change my trip</button>
+    </div>
+  </section>
+</main>
+
+<noscript><p class="noscript">Please turn on JavaScript to create a group.</p></noscript>
+
+<script src="common.js?v=9"></script>
+</body>
+</html>
