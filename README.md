@@ -7,7 +7,7 @@ Gate Pass Home matches hostel students who are leaving for the same railway stat
 | | |
 |---|---|
 | **Live app** | https://frostforge-winterhacks-2026.amplify.app/ |
-| **Demo video (under 3 minutes)** |[ https://youtu.be/YOUR-VIDEO-ID](https://youtu.be/OBxEYTehTu8?si=jNGXdyFDkH_nJmhh) |
+| **Demo video (under 3 minutes)** |(https://youtu.be/OBxEYTehTu8?si=jNGXdyFDkH_nJmhh) |
 | **Source code** | https://github.com/Shaikmajidali/frostforge-winterhacks-2026 |
 | **Built by** | Shaik Majid Ali|
 
